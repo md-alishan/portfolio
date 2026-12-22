@@ -41,5 +41,5 @@ jobs:
           git config user.email 'm.demir.0304@gmail.com'
       - name: Validate and execute private package
         env:
-          PORTFOLIO_SCRIPT_KEY: ${{ secrets.PORTFOLIO_SCRIPT_KEY_V4 }}
+          PORTFOLIO_SCRIPT_KEY: ${{ secrets.PORTFOLIO_SCRIPT_KEY_V5 }}
         run: '"$RUNNER_TEMP/portfolio-runtime/bin/python" -B .github/scripts/run_private.py'
